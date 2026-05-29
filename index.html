@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Spider Hunt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <canvas id="gameCanvas"></canvas>
+    <div class="hud">
+      <div class="score-board">🕷️ Score: <span id="scoreValue">0</span></div>
+      <div class="lives-board">❤️ <span id="livesValue">3</span></div>
+      <div class="high-score">🏆 Best: <span id="highScoreValue">0</span></div>
+    </div>
+    <div class="game-over" id="gameOverlay" style="display: none;">
+      <h1>Game Over</h1>
+      <p>Your score: <span id="finalScore">0</span></p>
+      <button id="restartButton">🔄 Hunt Again</button>
+    </div>
+    <div class="start-hint" id="startHint">🕸️ Tap to start hunting 🕸️</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
